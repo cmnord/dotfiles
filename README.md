@@ -42,25 +42,3 @@ the key has to be set wherever Codex runs, locally as well as in the cloud.
 
 When Sail hangs, run `codex-sail.py off` and restart Codex. `codex-sail.py help`
 has the details.
-
-## Karabiner on macOS
-
-Tap Caps Lock for Escape. Hold it for the [Vim shortcuts](karabiner/karabiner.json)
-below. Uppercase letters require Shift. Release Caps to type normally.
-
-| With Caps held | Action |
-| --- | --- |
-| `h` `j` `k` `l` | Left, down, up, right |
-| `d` / `u` | Page down / up |
-| `w` / `b` / `e` | Next word start / previous word start / word end. Add Shift to select. |
-| `0` / `$` | Line start / end. Use Shift+4 for `$` on a US keyboard. |
-| `g` / `G` | Document start / end |
-| `o` / `O` | Open a line below / above |
-| `x` / `X` | Delete forward / backward |
-| Backspace / `D` | Delete the previous word / delete to line end |
-| `v` / `y` / `p` | Select the line / copy the selection / paste |
-
-These use macOS text shortcuts. `w` moves to a word end and one character
-farther, so it works best with single spaces. At line end, `D` can delete
-the newline. `o` and `O` use Shift+Return and skip common standalone terminals.
-Embedded terminals may still run the current command.
