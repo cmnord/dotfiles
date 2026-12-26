@@ -184,10 +184,6 @@
                         "vendor_id": 1133
                     },
                     "ignore": false
-                },
-                {
-                    "identifiers": { "is_keyboard": true },
-                    "ignore": true
                 }
             ],
             "name": "Default",
