@@ -10,6 +10,9 @@ set nocompatible
 " Turn on syntax highlighting.
 syntax on
 
+" Load filetype-specific settings and indentation rules.
+filetype plugin indent on
+
 " Use new regular expression engine for Typescript syntax highlighting
 " performance
 set re=0
