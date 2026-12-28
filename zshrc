@@ -49,6 +49,7 @@ export EDITOR="vim"
 # Aliases
 alias py="python3"
 alias mv="mv -i"
+alias rg='rg -S'
 if (( $+commands[eza] )); then
   alias ls="eza"
 fi

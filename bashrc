@@ -31,6 +31,7 @@ export LESS="-Riq"
 
 alias py="python3"
 alias mv="mv -i"
+alias rg='rg -S'
 if command -v eza >/dev/null 2>&1; then
   alias ls="eza"
 fi
